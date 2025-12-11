@@ -82,8 +82,8 @@ pip install pandas psutil pywin32
 
 Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git https://github.com/anishvedant/Chrome-Browser-Data-Footprint-Extractor-Windows.git
+cd Chrome-Browser-Data-Footprint-Extractor-Windows
 ```
 
 (Optional) Create and activate a virtual environment, then install dependencies:
@@ -98,8 +98,6 @@ pip install pandas psutil pywin32
 Run from the project directory:
 ```bash
 python script.py
-# or, if renamed:
-python chrome_extractor.py
 ```
 
 What happens:
