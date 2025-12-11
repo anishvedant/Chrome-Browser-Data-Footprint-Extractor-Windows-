@@ -161,6 +161,3 @@ Intended for:
 
 Do not use this tool on machines, profiles, or accounts you do not own or administer. Unauthorized access to credentials and browser data may be illegal. Use it responsibly.
 
----
-
-If you want, we can also draft a short project description for the GitHub repo and a `requirements.txt`.
